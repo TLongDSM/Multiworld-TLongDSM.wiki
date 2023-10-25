@@ -27,24 +27,28 @@ Wave 1 (Start):
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
+
 Wave 2:
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
+
 Wave 3:
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
+
 Wave 4:
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
+
 Wave 5 (End):
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
@@ -85,24 +89,28 @@ Wave 1 (Start):
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
+
 Wave 2:
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
+
 Wave 3:
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
+
 Wave 4:
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
+
 Wave 5 (End):
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
