@@ -1,15 +1,45 @@
 # Dungeon Gem:
 Dungeon Gem là Dungen dùng để kiếm gem. Với tổng cộng có 4 tầng. Sức mạnh máu của quái vật sẽ tăng dần theo mỗi tầng. Cùng với sức mạnh quái vật tăng thì số lượng rơi gem ra của quái cũng sẽ tăng.
 Dưới đây là thông tin của mỗi tầng:
-## Dungen Gem 1
-## Dungen Gem 2
-## Dungen Gem 3
-## Dungen Gem 4
+## Dungeon Gem 1
+### Thông tin cơ bản:
+Dungeon Gem 1 là tầng đầu tiên của tổng 4 tầng Dungeon Gem. Là tầng đầu tiên nên số lượng và sức mạnh tổng thế của quái vật khá thấp, tuy nhiên số lượng quái đông đảo có thể gây khó khăn cho người chơi.
+- Dungeon này cần Dungeon Key: Gem 1 để có thể tham gia vào.
+- Có thể chơi đơn hoặc tạo party để hành trình trinh phục dễ dàng hơn.
+- Mặc định Dungeon này không khoá.
+- Tổng cộng có 5 Wave. 
+- Không có Boss.
+### Thông tin mỗi Wave:
+### Thông tin Quái Vật:
+## Dungeon Gem 2
+### Thông tin cơ bản:
+### Thông tin mỗi Wave:
+### Thông tin Quái Vật:
+## Dungeon Gem 3
+### Thông tin cơ bản:
+### Thông tin mỗi Wave:
+### Thông tin Quái Vật:
+## Dungeon Gem 4
+### Thông tin cơ bản:
+### Thông tin mỗi Wave:
+### Thông tin Quái Vật:
 # Dungeon EXP:
 Dungeon Gem là Dungen dùng để kiếm kinh nghiệm. Với tổng cộng có 4 tầng. Sức mạnh máu của quái vật sẽ tăng dần theo mỗi tầng. Cùng với sức mạnh quái vật tăng thì số lượng rơi kinh nghiệm của quái cũng sẽ tăng.
 Dưới đây là thông tin của mỗi tầng:
-## Dungen Exp 1
-## Dungen Exp 2
-## Dungen Exp 3
-## Dungen Exp 4
+## Dungeon Exp 1
+### Thông tin cơ bản:
+### Thông tin mỗi Wave:
+### Thông tin Quái Vật:
+## Dungeon Exp 2
+### Thông tin cơ bản:
+### Thông tin mỗi Wave:
+### Thông tin Quái Vật:
+## Dungeon Exp 3
+### Thông tin cơ bản:
+### Thông tin mỗi Wave:
+### Thông tin Quái Vật:
+## Dungeon Exp 4
+### Thông tin cơ bản:
+### Thông tin mỗi Wave:
+### Thông tin Quái Vật:
 # Dungeon Infinity:
