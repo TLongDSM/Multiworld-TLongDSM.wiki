@@ -58,7 +58,7 @@ Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 1`
 
 **----------------------------------------------------------- Thông tin quái vật -----------------------------------------------------------**
 
-**- Orc Minion Lvl 1: **
+- Orc Minion Lvl 1:
     > + Máu: 30
     > + Sát thương: 5
     > + Drop: 5 Gem
@@ -120,7 +120,7 @@ Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 2`
 
 **----------------------------------------------------------- Thông tin quái vật -----------------------------------------------------------**
 
-**- Orc Minion Lvl 2: **
+- Orc Minion Lvl 2: 
     > + Máu: 45
     > + Sát thương: 7
     > + Drop: 7 Gem
@@ -219,17 +219,17 @@ Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 3`
 
 **----------------------------------------------------------- Thông tin quái vật ------------------------------------------------------------**
 
-**- Orc Minion Lvl 2: **
+- Orc Minion Lvl 2: 
     > + Máu: 45
     > + Sát thương: 7
     > + Drop: 7 Gem
 
-**- Orc Archer: **
+- Orc Archer: 
     > + Máu: 60
     > + Sát thương: 7
     > + Drop: 10 Gem
 
-**- Orc Warrior: **
+- Orc Warrior: 
     > + Máu: 100
     > + Sát thương: 15
     > + Drop: 15 Gem
