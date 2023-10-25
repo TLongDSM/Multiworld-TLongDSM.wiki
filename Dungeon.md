@@ -123,8 +123,3 @@ Wave 5 (End):
 
 ***
 ## Dungeon Gem 4
-
-***
-# Dungeon EXP:
-***
-# Dungeon Infinity:
