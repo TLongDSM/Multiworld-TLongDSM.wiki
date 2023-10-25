@@ -21,35 +21,35 @@ Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 1`
 
 **----------------------------------------------------------- Thông tin mỗi Wave -----------------------------------------------------------**
 
-Wave 1 (Start):
+**Wave 1 (Start):**
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
 
-Wave 2:
+**Wave 2:**
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
 
-Wave 3:
+**Wave 3:**
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
 
-Wave 4:
+**Wave 4:**
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
 
-Wave 5 (End):
+**Wave 5 (End):**
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
@@ -58,7 +58,7 @@ Wave 5 (End):
 
 **----------------------------------------------------------- Thông tin quái vật -----------------------------------------------------------**
 
-- Orc Minion Lvl 1: 
+**- Orc Minion Lvl 1: **
     > + Máu: 30
     > + Sát thương: 5
     > + Drop: 5 Gem
@@ -83,35 +83,35 @@ Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 2`
 
 **----------------------------------------------------------- Thông tin mỗi Wave -----------------------------------------------------------**
 
-Wave 1 (Start):
+**Wave 1 (Start):**
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
 
-Wave 2:
+**Wave 2:**
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
 
-Wave 3:
+**Wave 3:**
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
 
-Wave 4:
+**Wave 4:**
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
 
-Wave 5 (End):
+**Wave 5 (End):**
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
@@ -120,7 +120,7 @@ Wave 5 (End):
 
 **----------------------------------------------------------- Thông tin quái vật -----------------------------------------------------------**
 
-- Orc Minion Lvl 2: 
+**- Orc Minion Lvl 2: **
     > + Máu: 45
     > + Sát thương: 7
     > + Drop: 7 Gem
@@ -144,7 +144,20 @@ Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 3`
 
 **----------------------------------------------------------- Thông tin mỗi Wave ------------------------------------------------------------**
 
-Wave 1 (Start):
+**Wave 1 (Start):**
+- Orc Minion Lvl 2: 
+    > + Tổng số lượng quái: 4
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 2
+    > + Thời gian mỗi lần spawn 1/5s
+
+- Orc Archer:
+    > + Tổng số lượng quái: 3
+    > + Tổng số vị trí spawn: 3
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+**Wave 2:**
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 4
     > + Tổng số vị trí spawn: 2
@@ -157,7 +170,7 @@ Wave 1 (Start):
     > + Tổng số lượng 1 vị trí spawn ra: 1
     > + Thời gian mỗi lần spawn 1
 
-Wave 2:
+**Wave 3:**
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 4
     > + Tổng số vị trí spawn: 2
@@ -170,7 +183,7 @@ Wave 2:
     > + Tổng số lượng 1 vị trí spawn ra: 1
     > + Thời gian mỗi lần spawn 1
 
-Wave 3:
+**Wave 4:**
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 4
     > + Tổng số vị trí spawn: 2
@@ -183,7 +196,7 @@ Wave 3:
     > + Tổng số lượng 1 vị trí spawn ra: 1
     > + Thời gian mỗi lần spawn 1
 
-Wave 4:
+**Wave 5:**
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 4
     > + Tổng số vị trí spawn: 2
@@ -196,20 +209,7 @@ Wave 4:
     > + Tổng số lượng 1 vị trí spawn ra: 1
     > + Thời gian mỗi lần spawn 1
 
-Wave 5:
-- Orc Minion Lvl 2: 
-    > + Tổng số lượng quái: 4
-    > + Tổng số vị trí spawn: 2
-    > + Tổng số lượng 1 vị trí spawn ra: 2
-    > + Thời gian mỗi lần spawn 1/5s
-
-- Orc Archer: 
-    > + Tổng số lượng quái: 3
-    > + Tổng số vị trí spawn: 3
-    > + Tổng số lượng 1 vị trí spawn ra: 1
-    > + Thời gian mỗi lần spawn 1
-
-BOSS:
+**BOSS:**
 - Orc Warrior: 
     > + Tổng số lượng quái: 1
     > + Tổng số vị trí spawn: 1
@@ -219,17 +219,17 @@ BOSS:
 
 **----------------------------------------------------------- Thông tin quái vật ------------------------------------------------------------**
 
-- Orc Minion Lvl 2: 
+**- Orc Minion Lvl 2: **
     > + Máu: 45
     > + Sát thương: 7
     > + Drop: 7 Gem
 
-- Orc Archer: 
+**- Orc Archer: **
     > + Máu: 60
     > + Sát thương: 7
     > + Drop: 10 Gem
 
-- Orc Warrior: 
+**- Orc Warrior: **
     > + Máu: 100
     > + Sát thương: 15
     > + Drop: 15 Gem
