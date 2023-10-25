@@ -5,7 +5,7 @@ Dưới đây là thông tin của mỗi tầng:
 ***
 
 ## Dungeon Gem 1
-***
+
 ### Thông tin cơ bản:
 Dungeon Gem 1 là tầng đầu tiên của tổng 4 tầng Dungeon Gem. Là tầng đầu tiên nên số lượng và sức mạnh tổng thế của quái vật khá thấp, tuy nhiên số lượng quái đông đảo có thể gây khó khăn cho người chơi.
 
@@ -18,7 +18,7 @@ Dungeon Gem 1 là tầng đầu tiên của tổng 4 tầng Dungeon Gem. Là t�
 Command join: `/md play gem1 <player>` chỉ có console và op có thể dùng
 
 Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 1`
-***
+
 ### Thông tin mỗi Wave:
 Wave 1 (Start):
 - Orc Minion Lvl 1: 
@@ -50,12 +50,15 @@ Wave 5 (End):
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-***
+
 ### Thông tin Quái Vật:
 - Orc Minion Lvl 1: 
     > + Máu:
     > + Sát thương:
     > + Drop:
+
+***
+
 ## Dungeon Gem 2
 ### Thông tin cơ bản:
 Dungeon Gem 2 là tầng thứ của tổng 4 tầng Dungeon Gem. Là tầng thứ nên số lượng và sức mạnh tổng thế của quái vật trung bình, tuy nhiên số lượng quái đông đảo có thể gây khó khăn cho người chơi.
@@ -69,7 +72,7 @@ Dungeon Gem 2 là tầng thứ của tổng 4 tầng Dungeon Gem. Là tầng th�
 Command join: `/md play gem2 <player>` chỉ có console và op có thể dùng
 
 Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 2`
-***
+
 ### Thông tin mỗi Wave:
 Wave 1 (Start):
 - Orc Minion Lvl 2: 
@@ -101,7 +104,7 @@ Wave 5 (End):
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-***
+
 ### Thông tin Quái Vật:
 - Orc Minion Lvl 2: 
     > + Máu:
