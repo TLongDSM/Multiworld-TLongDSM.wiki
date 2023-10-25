@@ -1,5 +1,5 @@
-Welcome to the HyronicSB-TLongDSM wiki!
-# 1
-test 1
-# 2
-test 2
+#Welcome to the HyronicSB-TLongDSM wiki!
+
+***
+
+# Hướng dẫn cài đặt:
