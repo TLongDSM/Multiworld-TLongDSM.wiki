@@ -21,35 +21,35 @@ Player gia Dungenon ở `/warp -> Dungeon`
 ***
 ### Thông tin mỗi Wave:
 #### Wave 1 (Start):
-> - Orc Minion:
->     > + Tổng số lượng quái             : 10
->     > + Tổng số vị trí spawn           : 5
+> - Orc Minion Lvl 1: 
+>     > + Tổng số lượng quái: 10
+>     > + Tổng số vị trí spawn: 5
 >     > + Tổng số lượng 1 vị trí spawn ra: 2
->     > + Thời gian mỗi lần spawn        : 1/5s
+>     > + Thời gian mỗi lần spawn 1/5s
 #### Wave 2:
-> - Orc Minion:
->     > + Tổng số lượng quái             : 10
->     > + Tổng số vị trí spawn           : 5
+> - Orc Minion Lvl 1: 
+>     > + Tổng số lượng quái: 10
+>     > + Tổng số vị trí spawn: 5
 >     > + Tổng số lượng 1 vị trí spawn ra: 2
->     > + Thời gian mỗi lần spawn        : 1/5s
+>     > + Thời gian mỗi lần spawn 1/5s
 #### Wave 3:
-> - Orc Minion:
->     > + Tổng số lượng quái             : 10
->     > + Tổng số vị trí spawn           : 5
+> - Orc Minion Lvl 1: 
+>     > + Tổng số lượng quái: 10
+>     > + Tổng số vị trí spawn: 5
 >     > + Tổng số lượng 1 vị trí spawn ra: 2
->     > + Thời gian mỗi lần spawn        : 1/5s
+>     > + Thời gian mỗi lần spawn 1/5s
 #### Wave 4:
-> - Orc Minion:
->     > + Tổng số lượng quái             : 10
->     > + Tổng số vị trí spawn           : 5
+> - Orc Minion Lvl 1: 
+>     > + Tổng số lượng quái: 10
+>     > + Tổng số vị trí spawn: 5
 >     > + Tổng số lượng 1 vị trí spawn ra: 2
->     > + Thời gian mỗi lần spawn        : 1/5s
+>     > + Thời gian mỗi lần spawn 1/5s
 #### Wave 5 (End):
-> - Orc Minion:
->     > + Tổng số lượng quái             : 10
->     > + Tổng số vị trí spawn           : 5
+> - Orc Minion Lvl 1: 
+>     > + Tổng số lượng quái: 10
+>     > + Tổng số vị trí spawn: 5
 >     > + Tổng số lượng 1 vị trí spawn ra: 2
->     > + Thời gian mỗi lần spawn        : 1/5s
+>     > + Thời gian mỗi lần spawn 1/5s
 ### Thông tin Quái Vật:
 ## Dungeon Gem 2
 ### Thông tin cơ bản:
