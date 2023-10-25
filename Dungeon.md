@@ -29,6 +29,12 @@ Dungeon Gem là Dungen dùng để kiếm kinh nghiệm. Với tổng cộng có
 Dưới đây là thông tin của mỗi tầng:
 ## Dungeon Exp 1
 ### Thông tin cơ bản:
+Dungeon Exp 1 là tầng đầu tiên của tổng 4 tầng Dungeon Exp. Là tầng đầu tiên nên số lượng và sức mạnh tổng thế của quái vật khá thấp, tuy nhiên số lượng quái đông đảo có thể gây khó khăn cho người chơi.
+- Dungeon này cần Dungeon Key: Exp 1 để có thể tham gia vào.
+- Có thể chơi đơn hoặc tạo party để hành trình trinh phục dễ dàng hơn.
+- Mặc định Dungeon này không khoá.
+- Tổng cộng có 5 Wave. 
+- Không có Boss.
 ### Thông tin mỗi Wave:
 ### Thông tin Quái Vật:
 ## Dungeon Exp 2
