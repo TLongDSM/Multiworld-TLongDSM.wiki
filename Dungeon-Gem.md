@@ -1,10 +1,9 @@
-# Dungeon Gem:
 Dungeon Gem là Dungen dùng để kiếm gem. Với tổng cộng có 4 tầng. Sức mạnh máu của quái vật sẽ tăng dần theo mỗi tầng. Cùng với sức mạnh quái vật tăng thì số lượng rơi gem ra của quái cũng sẽ tăng.
 Dưới đây là thông tin của mỗi tầng:
 
 ***
 
-## Dungeon Gem 1
+# Dungeon Gem 1
 
 **-------------------------------------------------------------------------------- Thông tin cơ bản --------------------------------------------------------------------------------**
 
@@ -62,7 +61,7 @@ Wave 5 (End):
 
 ***
 
-## Dungeon Gem 2
+# Dungeon Gem 2
 
 **-------------------------------------------------------------------------------- Thông tin cơ bản --------------------------------------------------------------------------------**
 
