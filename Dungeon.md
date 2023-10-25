@@ -15,7 +15,11 @@ Command join: `/md play gem1 <player>` chỉ có console và op có thể dùng
 Player gia Dungenon ở `/warp -> Dungeon`
 
 ### Thông tin mỗi Wave:
-##### Wave 1:
+#### Wave 1 (Start):
+#### Wave 2:
+#### Wave 3:
+#### Wave 4:
+#### Wave 5 (End):
 ### Thông tin Quái Vật:
 ## Dungeon Gem 2
 ### Thông tin cơ bản:
