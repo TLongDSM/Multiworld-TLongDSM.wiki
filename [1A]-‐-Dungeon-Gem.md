@@ -254,4 +254,139 @@ Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 4`
 
 **----------------------------------------------------------- Thông tin mỗi Wave ------------------------------------------------------------**
 
+**Wave 1 (Start):**
+- Orc Minion Lvl 2: 
+    > + Tổng số lượng quái: 4
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 2
+    > + Thời gian mỗi lần spawn 1/5s
+
+
+- Orc Warrior: 
+    > + Tổng số lượng quái: 3
+    > + Tổng số vị trí spawn: 3
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+
+- Orc Archer:
+    > + Tổng số lượng quái: 2
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+**Wave 2:**
+- Orc Minion Lvl 2: 
+    > + Tổng số lượng quái: 4
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 2
+    > + Thời gian mỗi lần spawn 1/5s
+
+
+- Orc Warrior: 
+    > + Tổng số lượng quái: 3
+    > + Tổng số vị trí spawn: 3
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+
+- Orc Archer:
+    > + Tổng số lượng quái: 2
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+**Wave 3:**
+- Orc Minion Lvl 2: 
+    > + Tổng số lượng quái: 4
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 2
+    > + Thời gian mỗi lần spawn 1/5s
+
+
+- Orc Warrior: 
+    > + Tổng số lượng quái: 3
+    > + Tổng số vị trí spawn: 3
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+
+- Orc Archer:
+    > + Tổng số lượng quái: 2
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+**Wave 4:**
+- Orc Minion Lvl 2: 
+    > + Tổng số lượng quái: 4
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 2
+    > + Thời gian mỗi lần spawn 1/5s
+
+
+- Orc Warrior: 
+    > + Tổng số lượng quái: 3
+    > + Tổng số vị trí spawn: 3
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+
+- Orc Archer:
+    > + Tổng số lượng quái: 2
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+**Wave 5:**
+- Orc Minion Lvl 2: 
+    > + Tổng số lượng quái: 4
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 2
+    > + Thời gian mỗi lần spawn 1/5s
+
+
+- Orc Warrior: 
+    > + Tổng số lượng quái: 3
+    > + Tổng số vị trí spawn: 3
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+
+- Orc Archer:
+    > + Tổng số lượng quái: 2
+    > + Tổng số vị trí spawn: 2
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
+**BOSS:**
+- Orc King: 
+    > + Tổng số lượng quái: 1
+    > + Tổng số vị trí spawn: 1
+    > + Tổng số lượng 1 vị trí spawn ra: 1
+    > + Thời gian mỗi lần spawn 1
+
 **----------------------------------------------------------- Thông tin quái vật ------------------------------------------------------------**
+
+
+- Orc Minion Lvl 2: 
+    > + Máu: 45
+    > + Sát thương: 7
+    > + Drop: 7 Gem
+
+- Orc Archer: 
+    > + Máu: 60
+    > + Sát thương: 7
+    > + Drop: 10 Gem
+
+- Orc Warrior: 
+    > + Máu: 100
+    > + Sát thương: 15
+    > + Drop: 15 Gem
+
+- Orc King: 
+    > + Máu: 650
+    > + Sát thương: 25
+    > + Drop: 300 Gem
+
+***
