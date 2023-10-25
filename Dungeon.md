@@ -10,6 +10,7 @@ Dungeon Gem 1 là tầng đầu tiên của tổng 4 tầng Dungeon Gem. Là t�
 - Tổng cộng có 5 Wave. 
 - Không có Boss.
 ### Thông tin mỗi Wave:
+##### Wave 1:
 ### Thông tin Quái Vật:
 ## Dungeon Gem 2
 ### Thông tin cơ bản:
