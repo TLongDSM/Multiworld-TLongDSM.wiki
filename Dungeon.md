@@ -20,31 +20,31 @@ Command join: `/md play gem1 <player>` chỉ có console và op có thể dùng
 Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 1`
 ***
 ### Thông tin mỗi Wave:
-#### Wave 1 (Start):
+Wave 1 (Start):
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-#### Wave 2:
+Wave 2:
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-#### Wave 3:
+Wave 3:
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-#### Wave 4:
+Wave 4:
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-#### Wave 5 (End):
+Wave 5 (End):
 - Orc Minion Lvl 1: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
@@ -71,31 +71,31 @@ Command join: `/md play gem2 <player>` chỉ có console và op có thể dùng
 Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 2`
 ***
 ### Thông tin mỗi Wave:
-#### Wave 1 (Start):
+Wave 1 (Start):
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-#### Wave 2:
+Wave 2:
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-#### Wave 3:
+Wave 3:
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-#### Wave 4:
+Wave 4:
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
     > + Tổng số lượng 1 vị trí spawn ra: 2
     > + Thời gian mỗi lần spawn 1/5s
-#### Wave 5 (End):
+Wave 5 (End):
 - Orc Minion Lvl 2: 
     > + Tổng số lượng quái: 10
     > + Tổng số vị trí spawn: 5
