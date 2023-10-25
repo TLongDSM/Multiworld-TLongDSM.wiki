@@ -12,7 +12,7 @@ Dungeon Gem 1 là tầng đầu tiên của tổng 4 tầng Dungeon Gem. Là t�
 
 Command join: `/md play gem1 <player>` chỉ có console và op có thể dùng
 
-Player gia Dungenon ở /warp -> Dungeon
+Player gia Dungenon ở `/warp -> Dungeon`
 
 ### Thông tin mỗi Wave:
 ##### Wave 1:
