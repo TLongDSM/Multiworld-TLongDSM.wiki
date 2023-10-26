@@ -1,5 +1,10 @@
-Dungeon Gem là Dungen dùng để kiếm gem. Với tổng cộng có 4 tầng. Sức mạnh máu của quái vật sẽ tăng dần theo mỗi tầng. Cùng với sức mạnh quái vật tăng thì số lượng rơi gem ra của quái cũng sẽ tăng.
-Dưới đây là thông tin của mỗi tầng:
+Tầng đầu tiên, quái vật có sức mạnh và máu tương đối thấp, phù hợp với người chơi mới bắt đầu. Số lượng gem rơi ra cũng tương đối ít.
+
+Từ tầng thứ hai trở đi, sức mạnh và máu của quái vật sẽ tăng dần. Người chơi cần có kỹ năng và trang bị tốt hơn để có thể vượt qua các tầng này. Số lượng gem rơi ra cũng sẽ tăng theo, giúp người chơi kiếm được nhiều gem hơn.
+
+Tầng thứ tư là tầng cuối cùng và cũng là khó nhất. Quái vật ở tầng này có sức mạnh và máu rất lớn, đòi hỏi người chơi phải có kỹ năng và trang bị tối thượng. Số lượng gem rơi ra ở tầng này cũng rất lớn, là phần thưởng xứng đáng cho những người chơi có thể vượt qua được thử thách.
+
+Dungeon Gem là một dungeon đầy thử thách, nhưng cũng rất hấp dẫn. Đây là một nơi lý tưởng để người chơi kiếm gem và nâng cao kỹ năng của mình.
 
 ***
 
@@ -7,17 +12,34 @@ Dưới đây là thông tin của mỗi tầng:
 
 **----------------------------------------------------------- Thông tin cơ bản -----------------------------------------------------------**
 
-Dungeon Gem 1 là tầng đầu tiên của tổng 4 tầng Dungeon Gem. Là tầng đầu tiên nên số lượng và sức mạnh tổng thế của quái vật khá thấp, tuy nhiên số lượng quái đông đảo có thể gây khó khăn cho người chơi.
+Dungeon Gem 1 là tầng đầu tiên của tổng 4 tầng Dungeon Gem. Tầng này có số lượng và sức mạnh tổng thể của quái vật khá thấp, nhưng số lượng quái đông đảo có thể gây khó khăn cho người chơi.
 
-- Dungeon này cần Dungeon Key: Gem 1 để có thể tham gia vào.
-- Có thể chơi đơn hoặc tạo party để hành trình trinh phục dễ dàng hơn.
-- Mặc định Dungeon này không khoá.
-- Tổng cộng có 5 Wave. 
-- Không có Boss.
+**Điều kiện tham gia:**
 
-Command join: `/md play gem1 <player>` chỉ có console và op có thể dùng
+      Có Dungeon Key: Gem 1.
+      Có thể chơi đơn hoặc tạo party.
 
-Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 1`
+**Thông tin chi tiết:**
+
+      Tổng cộng có 5 Wave.
+      Không có Boss.
+
+**Cách tham gia:**
+
+      Console hoặc OP sử dụng lệnh /md play gem1 <player> để đưa người chơi vào dungeon.
+      Người chơi sử dụng lệnh /warp dungeon gem gem1 để di chuyển đến dungeon.
+
+**Lưu ý:**
+
+      Dungeon này mặc định không khoá.
+
+**Khuyến nghị:**
+
+      Người chơi nên chuẩn bị kỹ lưỡng trước khi tham gia dungeon, đặc biệt là trang bị và kỹ năng.
+
+**Tóm tắt:**
+
+      Dungeon Gem 1 là một dungeon tương đối dễ dàng, phù hợp với người chơi mới bắt đầu. Tuy nhiên, người chơi vẫn nên chuẩn bị kỹ lưỡng trước khi tham gia để có thể vượt qua thử thách.
 
 **----------------------------------------------------------- Thông tin mỗi Wave -----------------------------------------------------------**
 
