@@ -16,30 +16,35 @@ Dungeon Gem 1 là tầng đầu tiên của tổng 4 tầng Dungeon Gem. Tầng 
 
 **Điều kiện tham gia:**
 
-      Có Dungeon Key: Gem 1.
-      Có thể chơi đơn hoặc tạo party.
+> Có Dungeon Key: Gem 1.
+
+> Có thể chơi đơn hoặc tạo party.
 
 **Thông tin chi tiết:**
 
-      Tổng cộng có 5 Wave.
-      Không có Boss.
+> Tổng cộng có 5 Wave.
+
+> Không có Boss.
 
 **Cách tham gia:**
 
-      Console hoặc OP sử dụng lệnh /md play gem1 <player> để đưa người chơi vào dungeon.
-      Người chơi sử dụng lệnh /warp dungeon gem gem1 để di chuyển đến dungeon.
+> Console hoặc OP sử dụng lệnh /md play gem1 <player> để đưa người chơi vào dungeon.
+
+> Người chơi sử dụng lệnh /warp -> dungeon -> gem -> gem1 để di chuyển đến dungeon.
 
 **Lưu ý:**
 
-      Dungeon này mặc định không khoá.
+> Dungeon này mặc định không khoá.
 
 **Khuyến nghị:**
 
-      Người chơi nên chuẩn bị kỹ lưỡng trước khi tham gia dungeon, đặc biệt là trang bị và kỹ năng.
+> Người chơi nên chuẩn bị kỹ lưỡng trước khi tham gia dungeon, đặc biệt là trang bị và kỹ năng.
 
 **Tóm tắt:**
 
-      Dungeon Gem 1 là một dungeon tương đối dễ dàng, phù hợp với người chơi mới bắt đầu. Tuy nhiên, người chơi vẫn nên chuẩn bị kỹ lưỡng trước khi tham gia để có thể vượt qua thử thách.
+> Dungeon Gem 1 là một dungeon tương đối dễ dàng, phù hợp với người chơi mới bắt đầu. Tuy nhiên, người chơi vẫn nên chuẩn bị kỹ lưỡng trước khi tham gia để có thể vượt qua thử thách.
+
+
 
 **----------------------------------------------------------- Thông tin mỗi Wave -----------------------------------------------------------**
 
@@ -91,17 +96,40 @@ Dungeon Gem 1 là tầng đầu tiên của tổng 4 tầng Dungeon Gem. Tầng 
 
 **----------------------------------------------------------- Thông tin cơ bản -----------------------------------------------------------**
 
-Dungeon Gem 2 là tầng thứ 2 của tổng 4 tầng Dungeon Gem. Là tầng thứ nên số lượng và sức mạnh tổng thế của quái vật trung bình, tuy nhiên số lượng quái đông đảo có thể gây khó khăn cho người chơi.
+Dungeon Gem 2 là tầng thứ hai của tổng 4 tầng Dungeon Gem. Tầng này có số lượng và sức mạnh tổng thể của quái vật trung bình, nhưng số lượng quái đông đảo có thể gây khó khăn cho người chơi.
 
-- Dungeon này cần Dungeon Key: Gem 2 để có thể tham gia vào.
-- Có thể chơi đơn hoặc tạo party để hành trình trinh phục dễ dàng hơn.
-- Mặc định Dungeon này sẽ khoá, có thể mở khoá khi sở hưu Unblock Dungeon: Gem 2.
-- Tổng cộng có 5 Wave. 
-- Không có Boss.
+**Điều kiện tham gia:**
 
-Command join: `/md play gem2 <player>` chỉ có console và op có thể dùng
+> Có Dungeon Key: Gem 2.
 
-Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 2`
+> Có Unblock Dungeon: Gem 2.
+
+> Có thể chơi đơn hoặc tạo party.
+
+**Thông tin chi tiết:**
+
+> Tổng cộng có 5 Wave.
+
+> Không có Boss.
+
+**Cách tham gia:**
+
+> Console hoặc OP sử dụng lệnh /md play gem2 <player> để đưa người chơi vào dungeon.
+
+> Người chơi sử dụng lệnh /warp -> dungeon -> gem -> gem2 để di chuyển đến dungeon.
+
+**Lưu ý:**
+
+> Dungeon này mặc định sẽ khoá.
+
+**Khuyến nghị:**
+
+> Người chơi nên chuẩn bị kỹ lưỡng trước khi tham gia dungeon, đặc biệt là trang bị và kỹ năng.
+
+**Tóm tắt:**
+
+> Dungeon Gem 2 là một dungeon tương đối thử thách, phù hợp với người chơi có kinh nghiệm. Tuy nhiên, người chơi vẫn nên chuẩn bị kỹ lưỡng trước khi tham gia để có thể vượt qua thử thách.
+
 
 **----------------------------------------------------------- Thông tin mỗi Wave -----------------------------------------------------------**
 
@@ -152,17 +180,39 @@ Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 2`
 
 **----------------------------------------------------------- Thông tin cơ bản ------------------------------------------------------------**
 
-Dungeon Gem 3 là tầng thứ 3 của tổng 4 tầng Dungeon Gem. Là tầng này sức mạnh tộng thể của quái vật đã ở một tầm cao mới, cùng với số lượng quái đông đảo có thể gây khó khăn cho người chơi.
+Dungeon Gem 3 là tầng thứ ba của tổng 4 tầng Dungeon Gem. Tầng này có sức mạnh tổng thể của quái vật ở một tầm cao mới, cùng với số lượng quái đông đảo có thể gây khó khăn cho người chơi.
 
-- Dungeon này cần Dungeon Key: Gem 3 để có thể tham gia vào.
-- Có thể chơi đơn hoặc tạo party để hành trình trinh phục dễ dàng hơn.
-- Mặc định Dungeon này sẽ khoá, có thể mở khoá khi sở hưu Unblock Dungeon: Gem 3.
-- Tổng cộng có 6 Wave. 
-- Có Boss.
+**Điều kiện tham gia:**
 
-Command join: `/md play gem3 <player>` chỉ có console và op có thể dùng
+> Có Dungeon Key: Gem 3.
 
-Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 3`
+> Có Unblock Dungeon: Gem 3.
+
+> Có thể chơi đơn hoặc tạo party.
+
+**Thông tin chi tiết:**
+
+> Tổng cộng có 6 Wave.
+
+> Có Boss.
+
+**Cách tham gia:**
+
+> Console hoặc OP sử dụng lệnh /md play gem3 <player> để đưa người chơi vào dungeon.
+
+> Người chơi sử dụng lệnh /warp -> dungeon -> gem -> gem3 để di chuyển đến dungeon.
+
+**Lưu ý:**
+
+> Dungeon này mặc định sẽ khoá.
+
+**Khuyến nghị:**
+
+> Người chơi nên chuẩn bị kỹ lưỡng trước khi tham gia dungeon, đặc biệt là trang bị và kỹ năng.
+
+**Tóm tắt:**
+
+> Dungeon Gem 3 là một dungeon cực kỳ thử thách, phù hợp với người chơi có kỹ năng và trang bị cao cấp. Tuy nhiên, người chơi vẫn nên chuẩn bị kỹ lưỡng trước khi tham gia để có thể vượt qua thử thách.
 
 **----------------------------------------------------------- Thông tin mỗi Wave ------------------------------------------------------------**
 
@@ -262,17 +312,39 @@ Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 3`
 
 **----------------------------------------------------------- Thông tin cơ bản ------------------------------------------------------------**
 
-Dungeon Gem 4 là tầng cuối cùng của tổng 4 tầng Dungeon Gem. Là tầng này sức mạnh tộng thể của quái vật đã ở một tầm cao mới, cùng với số lượng quái đông đảo có thể gây khó khăn cho người chơi.
+Dungeon Gem 4 là tầng cuối cùng của tổng 4 tầng Dungeon Gem. Tầng này có sức mạnh tổng thể của quái vật ở một tầm cao mới, cùng với số lượng quái đông đảo, tạo nên một thử thách vô cùng khó khăn cho người chơi.
 
-- Dungeon này cần Dungeon Key: Gem 4 để có thể tham gia vào.
-- Có thể chơi đơn hoặc tạo party để hành trình trinh phục dễ dàng hơn.
-- Mặc định Dungeon này sẽ khoá, có thể mở khoá khi sở hưu Unblock Dungeon: Gem 4.
-- Tổng cộng có 5 Wave. 
-- Có Boss.
+**Điều kiện tham gia:**
 
-Command join: `/md play gem4 <player>` chỉ có console và op có thể dùng
+> Có Dungeon Key: Gem 4.
 
-Player gia Dungenon ở `/warp -> Dungeon -> Gem -> Gem 4`
+> Có Unblock Dungeon: Gem 4.
+
+> Có thể chơi đơn hoặc tạo party.
+
+**Thông tin chi tiết:**
+
+> Tổng cộng có 5 Wave.
+
+> Có Boss.
+
+**Cách tham gia:**
+
+> Console hoặc OP sử dụng lệnh /md play gem4 <player> để đưa người chơi vào dungeon.
+
+> Người chơi sử dụng lệnh /warp -> dungeon -> gem -> gem4 để di chuyển đến dungeon.
+
+**Lưu ý:**
+
+> Dungeon này mặc định sẽ khoá.
+
+**Khuyến nghị:**
+
+> Người chơi nên chuẩn bị kỹ lưỡng trước khi tham gia dungeon, đặc biệt là trang bị và kỹ năng cao cấp.
+
+**Tóm tắt:**
+
+> Dungeon Gem 4 là một dungeon cực kỳ thử thách, chỉ dành cho những người chơi có kỹ năng và trang bị tốt nhất.
 
 **----------------------------------------------------------- Thông tin mỗi Wave ------------------------------------------------------------**
 
